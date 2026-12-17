@@ -6,7 +6,9 @@ I've spent close to five years building web platforms with **NestJS, Python, Fas
 
 [Portfolio](https://portfolio-v2-nine-alpha-21.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anass-elamrani/)
 
-## Featured: [newsLoop AI](https://github.com/AnassElamrani/newsLoop-ai)
+## Projects
+
+### [newsLoop AI](https://github.com/AnassElamrani/newsLoop-ai)
 
 An AI agent that turns a news topic into a short, narrated map-explainer video. It researches the facts, writes the script, records the voice-over, plans each scene and renders the result.
 
@@ -15,6 +17,16 @@ An AI agent that turns a news topic into a short, narrated map-explainer video. 
 - **Every video gets a quality check.** A second LLM scores the script, while code checks length, captions and icons.
 
 `Python` `LangGraph` `OpenAI` `Skia` `ffmpeg`
+
+### [StarzMix AI](https://github.com/AnassElamrani/starzmix-ai)
+
+The search assistant for StarzMix, a musician discovery app. Users ask in plain language, such as "drummers near me" or "guitaristes à Casa qui jouent du jazz", and an AI agent searches the database to find matching musicians and posts.
+
+- **The model never writes SQL.** It can only call three search tools, and the database account can only read.
+- **Answers point to real results.** Any musician or post the search tools didn't return is dropped.
+- **Its behavior is tested.** 20 evals check its tool choices, its output and how it handles off-topic or prompt-injection requests.
+
+`Python` `FastAPI` `OpenAI` `PostgreSQL` `LangSmith`
 
 ## Tools I use
 
