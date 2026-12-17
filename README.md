@@ -1,10 +1,6 @@
-<a href="https://portfolio-v2-nine-alpha-21.vercel.app">
-  <img src="assets/banner.svg" alt="Anass Elamrani, Full Stack &amp; AI Developer, Casablanca, Morocco" width="100%">
-</a>
+### Anass Elamrani - Full Stack & AI Developer.
 
 I've spent close to five years building web platforms with **NestJS, Python, FastAPI, React and TypeScript**. These days, I'm also building **AI agents**.
-
-[Portfolio](https://portfolio-v2-nine-alpha-21.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anass-elamrani/)
 
 ## Projects
 
@@ -35,5 +31,3 @@ The search assistant for StarzMix, a musician discovery app. Users ask in plain 
 **AI:** LangGraph, LangChain, LangSmith, OpenAI API, Whisper<br>
 **Data:** PostgreSQL, MySQL, MongoDB<br>
 **Testing and delivery:** Jest, Vitest, Cypress, Docker, CI/CD
-
-Certified graduate of **1337**, the 42 network's coding school, after three years of project-based study. I'm excited about what AI makes possible, and I learn best by building with it.
