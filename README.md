@@ -20,6 +20,7 @@ An AI agent that turns a news topic into a short, narrated map-explainer video. 
 
 **Backend:** NestJS, Python, FastAPI, RabbitMQ<br>
 **Frontend:** React, TypeScript, Redux, Tailwind CSS<br>
+**AI:** LangGraph, LangChain, LangSmith, OpenAI API, Whisper<br>
 **Data:** PostgreSQL, MySQL, MongoDB<br>
 **Testing and delivery:** Jest, Vitest, Cypress, Docker, CI/CD
 
